@@ -65,3 +65,6 @@ Sammanställ prompts som använts i detta projektet
 
 Dessa prompts har använts aktivt för att felsöka, förbättra kodstruktur och stärka testning – i linje med kravet på prompt-engineering.
 
+Efter allt detta har hela projektet matats in utan tidigare prompts för att kolla om det möter alla ställda krav. 
+Utan tidigare prompts för att minska Ai:ns bias.
+då användes Claude Sonnet 4.5
